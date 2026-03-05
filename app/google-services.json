@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "656187668080",
+    "project_id": "dad48",
+    "storage_bucket": "dad48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:6561:android:681df886d79240896326b5",
+        "android_client_info": {
+          "package_name": "com.google.firebase.quickstart.fcm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "6lQEhGTB8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656:android:3bc1c6b05ebf9f726326b5",
+        "android_client_info": {
+          "package_name": ""
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "6lQEhGTB8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
